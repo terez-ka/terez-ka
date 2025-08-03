@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hello, I'm a Research-Tech Virtual Assistant & Junior Data Analyst
 
-<!--
-**terez-ka/terez-ka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔬 15+ years in nanotech R&D | 📊 Now diving into data analytics  
+💡 Passionate about data, experiments, and turning complexity into clarity  
+🌍 Looking for remote freelance roles in **junior data analysis** or **research support**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Skills & Tools  
+- SQL (PostgreSQL), Excel, Python (pandas, matplotlib)  
+- Experimental design & technical reporting  
+- Data cleaning, visualization & insights  
+- AI tools for research and productivity
+
+---
+
+🚀 Currently building my portfolio of data projects  
+📚 Lifelong learner – exploring the intersection of science, tech & data  
+🤝 Open to collaborations and freelance opportunities
